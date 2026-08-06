@@ -1,10 +1,10 @@
 # Olá! Eu sou a Yorrane 👋
 
-👩‍💻 Analista de Negócios | Em transição para QA (Quality Assurance)
+👩‍💻 Analista de QA (Quality Assurance)
 
-Olá! Atualmente atuo como Analista de Negócios, com experiência em levantamento e análise de requisitos, validação de sistemas e apoio aos processos de testes.
+Formada em Análise e Desenvolvimento de Sistemas, apaixonada por tecnologia e qualidade de software.
 
-Estou em transição para a área de Qualidade de Software (QA), com foco em testes manuais, testes de APIs e evolução em automação.
+Atualmente atuo com testes funcionais, validação de requisitos e testes de regressão, contribuindo para entregar produtos com mais qualidade e confiabilidade.
 
 ---
 
